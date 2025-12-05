@@ -1,0 +1,133 @@
+site_name: AI Documentation Framework
+site_url: https://hygge-soft.github.io/ai-docs-framework/
+site_description: AI-powered documentation framework for enterprise projects with ISO & GDPR compliance
+site_author: Yevhenii Sukhov - CTO, Hygge Software
+repo_url: https://github.com/Hygge-soft/ai-docs-framework
+repo_name: Hygge-soft/ai-docs-framework
+edit_uri: edit/main/docs/
+
+# Documentation structure
+nav:
+  - Home: index.md
+  - Guides:
+      - Quick Start: guides/quick-start.md
+      - GitHub MCP Setup: guides/github-mcp-setup.md
+      - Documentation Standards: guides/documentation-standards.md
+  - Templates:
+      - Release Sign-Off: templates/release-signoff-template.md
+
+# Theme configuration
+theme:
+  name: material
+  logo: _theme/assets/logo-light.svg
+  favicon: _theme/assets/favicon.png
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+# Extensions
+markdown_extensions:
+  # Python Markdown
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Anchor link to this section
+      toc_depth: 4
+  
+  # Python Markdown Extensions
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid_custom
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+# Plugins
+plugins:
+  - search:
+      lang: 
+        - en
+        - ru
+  - mermaid2:
+      version: 10.9.0
+      arguments:
+        theme: |
+          ^(JSON.parse(__md_get("__palette").index == 1)) ? 'dark' : 'light'
+  - git-revision-date-localized:
+      enable_creation_date: true
+      type: timeago
+      fallback_to_build_date: true
+
+# Extra configuration
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Hygge-soft/ai-docs-framework
+  generator: false
+
+# Copyright
+copyright: Copyright &copy; 2025 Hygge Software
+
+# Extra CSS
+extra_css:
+  - _theme/stylesheets/extra.css
+
+# Extra JavaScript
+extra_javascript:
+  - _theme/javascripts/print-button.js
+

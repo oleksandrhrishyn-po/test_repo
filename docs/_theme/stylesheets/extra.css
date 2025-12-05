@@ -1,0 +1,804 @@
+/* ===== shadcn-inspired color scheme for Material theme ===== */
+
+:root {
+    /* Override Material's blue with neutral dark colors */
+    --md-primary-fg-color: #0A0A0A !important;
+    --md-primary-fg-color--light: #18181B !important;
+    --md-primary-fg-color--dark: #000000 !important;
+    --md-primary-bg-color: #FFFFFF !important;
+    --md-accent-fg-color: #0A0A0A !important;
+    --md-accent-fg-color--transparent: rgba(10, 10, 10, 0.1) !important;
+    
+    /* Light mode backgrounds and text */
+    --md-default-fg-color: #0A0A0A !important;
+    --md-default-fg-color--light: #3F3F46 !important;
+    --md-default-fg-color--lighter: #52525B !important;
+    --md-default-fg-color--lightest: #E4E4E7 !important;
+    --md-default-bg-color: #FFFFFF !important;
+    --md-default-bg-color--light: #FAFAFA !important;
+    --md-default-bg-color--lighter: #F4F4F5 !important;
+    --md-default-bg-color--lightest: #FFFFFF !important;
+    
+    /* Light mode code and borders */
+    --md-code-bg-color: #F4F4F5 !important;
+    --md-code-fg-color: #0A0A0A !important;
+    --md-typeset-table-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+[data-md-color-scheme="slate"] {
+    /* Dark mode - very dark backgrounds like shadcn */
+    --md-primary-fg-color: #FAFAFA !important;
+    --md-primary-fg-color--light: #F4F4F5 !important;
+    --md-primary-fg-color--dark: #FFFFFF !important;
+    --md-primary-bg-color: #0A0A0A !important;
+    --md-accent-fg-color: #FAFAFA !important;
+    --md-accent-fg-color--transparent: rgba(250, 250, 250, 0.1) !important;
+    
+    /* Dark mode text colors */
+    --md-default-fg-color: #FAFAFA !important;
+    --md-default-fg-color--light: #D4D4D8 !important;
+    --md-default-fg-color--lighter: #A1A1AA !important;
+    --md-default-fg-color--lightest: #27272A !important;
+    
+    /* Dark mode backgrounds - very dark */
+    --md-default-bg-color: #0A0A0A !important;
+    --md-default-bg-color--light: #18181B !important;
+    --md-default-bg-color--lighter: #27272A !important;
+    --md-default-bg-color--lightest: #3F3F46 !important;
+    
+    /* Dark mode code and borders */
+    --md-code-bg-color: #18181B !important;
+    --md-code-fg-color: #FAFAFA !important;
+    --md-typeset-table-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* ===== Typography - Better font readability ===== */
+
+/* Use system fonts for better readability */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol" !important;
+}
+
+.md-typeset {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 0.6rem !important;
+    line-height: 1.7 !important;
+}
+
+/* ===== Remove Material theme brightness and make it minimal ===== */
+
+/* Remove header gradient and shadows */
+.md-header {
+    background-color: var(--md-default-bg-color);
+    box-shadow: none;
+    border-bottom: 1px solid var(--md-typeset-table-color);
+}
+
+/* Clean navigation tabs */
+.md-tabs {
+    background-color: transparent;
+    box-shadow: none;
+    border-bottom: 1px solid var(--md-typeset-table-color);
+}
+
+/* Remove sidebar shadows */
+.md-sidebar {
+    box-shadow: none;
+}
+
+/* Clean links - less bright */
+.md-typeset a {
+    color: var(--md-primary-fg-color);
+}
+
+.md-typeset a:hover {
+    color: var(--md-accent-fg-color);
+}
+
+/* Clean buttons */
+.md-button {
+    background-color: var(--md-primary-fg-color);
+    color: var(--md-primary-bg-color);
+    border-radius: 6px;
+}
+
+.md-button--primary {
+    background-color: var(--md-primary-fg-color);
+    color: var(--md-primary-bg-color);
+}
+
+/* Minimal search bar */
+.md-search__form {
+    background-color: var(--md-default-bg-color--lighter);
+    border: 1px solid var(--md-typeset-table-color);
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+/* Clean tables */
+.md-typeset table:not([class]) {
+    border: 1px solid var(--md-typeset-table-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+    background-color: var(--md-code-bg-color);
+    color: var(--md-default-fg-color);
+    font-weight: 600;
+    border: none;
+}
+
+.md-typeset table:not([class]) td {
+    border-top: 1px solid var(--md-typeset-table-color);
+}
+
+/* Remove navigation hover effects brightness */
+.md-nav__link:hover {
+    color: var(--md-accent-fg-color);
+}
+
+.md-nav__link--active {
+    color: var(--md-primary-fg-color);
+}
+
+/* Clean code blocks */
+.md-typeset pre>code {
+    border-radius: 6px;
+}
+
+/* ===== Layout adjustments ===== */
+
+/* Widen the main content container */
+.md-content__inner {
+    max-width: 1100px !important;
+    margin: 0 auto;
+}
+
+article {
+    max-width: 100% !important;
+    padding: 0 50px;
+}
+
+/* Adjust the overall grid */
+.md-grid {
+    max-width: 80% !important;
+}
+
+/* Make tables use full width */
+.md-typeset table:not([class]) {
+    width: 100%;
+    display: table;
+}
+
+/* Remove all unnecessary shadows and gradients */
+.md-header,
+.md-tabs,
+.md-sidebar,
+.md-nav,
+.md-search,
+.md-footer {
+    box-shadow: none !important;
+    font-size: 0.6rem !important;
+}
+
+/* Ensure icons are visible */
+.md-icon,
+.md-icon svg {
+    color: inherit !important;
+    fill: currentColor !important;
+}
+
+/* Fix navigation icons */
+.md-nav__icon {
+    color: var(--md-default-fg-color) !important;
+}
+
+/* Fix search icon */
+.md-search__icon {
+    color: var(--md-default-fg-color) !important;
+}
+
+/* Fix theme toggle icon */
+.md-header__button {
+    color: var(--md-default-fg-color) !important;
+}
+
+/* Ensure sidebar navigation is visible */
+.md-nav__link {
+    color: var(--md-default-fg-color) !important;
+}
+
+.md-nav__link--active {
+    color: var(--md-default-fg-color) !important;
+    font-weight: 600;
+}
+
+/* Fix tabs text color */
+.md-tabs__link {
+    color: var(--md-default-fg-color) !important;
+}
+
+.md-tabs__link--active {
+    color: var(--md-default-fg-color) !important;
+    font-weight: 600;
+}
+
+/* Make sure logo is visible */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Theme-aware logo switching */
+.md-header__button.md-logo img {
+    content: url('../assets/logo-light.svg');
+}
+
+[data-md-color-scheme="slate"] .md-header__button.md-logo img {
+    content: url('../assets/logo-dark.svg');
+}
+
+/* ===== Mermaid diagrams - ensure they render properly ===== */
+
+/* Ensure Mermaid container is visible and centered */
+.mermaid {
+    background-color: transparent !important;
+    text-align: center;
+    margin: 1.5em 0;
+    padding: 1em;
+    overflow: visible !important;
+}
+
+/* Reset SVG styles for Mermaid */
+.mermaid svg {
+    max-width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+/* Make sure pre elements containing mermaid don't have weird styles */
+pre.mermaid {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    overflow: visible !important;
+}
+
+/* Ensure mermaid renders before the script loads */
+.mermaid[data-processed="false"] {
+    display: block;
+    visibility: visible;
+}
+
+/* Fix for Material theme interference */
+.md-typeset .mermaid {
+    line-height: normal;
+}
+
+/* ===== Enhanced Navigation Tree View ===== */
+
+/* Primary navigation items */
+.md-nav--primary > .md-nav__list > .md-nav__item {
+    margin-bottom: 0.5rem;
+}
+
+/* Section headers (Applications, Architecture, etc) */
+.md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__link {
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--md-default-fg-color) !important;
+    padding: 0.5rem 0.6rem;
+    margin-bottom: 0.25rem;
+}
+
+/* Nested level 1 (AI Partner) */
+.md-nav--primary .md-nav__item .md-nav__item {
+    margin-left: 0.75rem;
+    border-left: 2px solid var(--md-typeset-table-color);
+    padding-left: 0.5rem;
+}
+
+/* Nested level 1 links */
+.md-nav--primary .md-nav__item .md-nav__item > .md-nav__link {
+    font-weight: 500;
+    font-size: 0.7rem;
+    padding: 0.4rem 0.6rem;
+    color: var(--md-default-fg-color--light) !important;
+}
+
+/* Nested level 2 (Charter, Prototype, Roadmap) */
+.md-nav--primary .md-nav__item .md-nav__item .md-nav__item {
+    margin-left: 0.75rem;
+    border-left: 2px solid var(--md-typeset-table-color);
+    padding-left: 0.5rem;
+}
+
+/* Nested level 2 links */
+.md-nav--primary .md-nav__item .md-nav__item .md-nav__item > .md-nav__link {
+    font-weight: 300;
+    font-size: 0.6rem;
+    padding: 0.35rem 0.6rem;
+    color: var(--md-default-fg-color--light) !important;
+    position: relative;
+}
+
+/* Add subtle dot for deepest level items */
+.md-nav--primary .md-nav__item .md-nav__item .md-nav__item > .md-nav__link::before {
+    content: "•";
+    position: absolute;
+    left: -0.75rem;
+    color: var(--md-default-fg-color--light);
+    font-size: 0.8rem;
+}
+
+/* Active state for all levels */
+.md-nav__link--active {
+    color: var(--md-primary-fg-color) !important;
+    font-weight: 700 !important;
+    background-color: var(--md-code-bg-color);
+    border-radius: 4px;
+}
+
+/* Hover states for nested items */
+.md-nav--primary .md-nav__item .md-nav__link:hover {
+    background-color: var(--md-code-bg-color);
+    border-radius: 4px;
+    color: var(--md-primary-fg-color) !important;
+}
+
+/* Expandable navigation items (with children) */
+.md-nav__item--nested > .md-nav__link {
+    font-weight: 600 !important;
+}
+
+/* Adjust toggle icon for sections */
+.md-nav__toggle ~ .md-nav__link {
+    padding-right: 2rem;
+}
+
+/* Spacing between top-level sections */
+.md-nav--primary > .md-nav__list > .md-nav__item:not(:last-child) {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--md-typeset-table-color);
+}
+
+.md-typeset__table {
+    width: 100%;
+}
+
+/* ===== Back to Top Button ===== */
+
+/* Hide the default back to top button */
+.md-top {
+    display: none !important;
+}
+
+/* ===== PRINT STYLES FOR PDF EXPORT ===== */
+
+@media print {
+    /* Page setup */
+    @page {
+        size: A4;
+        margin: 2cm 1.5cm;
+    }
+
+    /* Hide all UI elements */
+    .md-header,
+    .md-tabs,
+    .md-sidebar,
+    .md-sidebar--primary,
+    .md-sidebar--secondary,
+    .md-nav,
+    .md-search,
+    .md-footer,
+    .md-footer-meta,
+    .md-content__button,
+    .md-top,
+    .md-dialog,
+    .md-announce,
+    nav,
+    button,
+    .git-revision-date-localized-plugin,
+    .md-source,
+    .md-source__icon,
+    .md-source-file,
+    .md-icon,
+    time,
+    svg.md-icon {
+        display: none !important;
+        visibility: hidden !important;
+    }
+    
+    /* Hide metadata section at top of pages */
+    .md-content__inner > p:first-of-type {
+        display: none !important;
+    }
+    
+    /* Hide any git revision info */
+    span[class*="git-revision"],
+    div[class*="git-revision"],
+    .timeago {
+        display: none !important;
+    }
+
+    /* Show only main content */
+    body {
+        background: white !important;
+        font-size: 11pt;
+        line-height: 1.5;
+        color: black;
+    }
+
+    /* Full width for content */
+    .md-grid {
+        max-width: 100% !important;
+    }
+
+    .md-main {
+        display: block !important;
+        height: auto !important;
+    }
+
+    .md-main__inner {
+        margin: 0 !important;
+        height: auto !important;
+    }
+
+    .md-content {
+        display: block !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .md-content__inner {
+        margin: 0 !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+    }
+
+    article {
+        max-width: 100% !important;
+        padding: 0 !important;
+    }
+
+    /* Typography for print */
+    .md-typeset {
+        font-size: 11pt !important;
+        line-height: 1.5 !important;
+        color: black !important;
+    }
+
+    .md-typeset h1 {
+        font-size: 24pt;
+        font-weight: 700;
+        margin-top: 0;
+        margin-bottom: 12pt;
+        page-break-after: avoid;
+        color: black;
+    }
+
+    .md-typeset h2 {
+        font-size: 18pt;
+        font-weight: 600;
+        margin-top: 18pt;
+        margin-bottom: 10pt;
+        page-break-after: avoid;
+        color: black;
+    }
+
+    .md-typeset h3 {
+        font-size: 14pt;
+        font-weight: 600;
+        margin-top: 14pt;
+        margin-bottom: 8pt;
+        page-break-after: avoid;
+        color: black;
+    }
+
+    .md-typeset h4,
+    .md-typeset h5,
+    .md-typeset h6 {
+        font-size: 12pt;
+        font-weight: 600;
+        margin-top: 12pt;
+        margin-bottom: 6pt;
+        page-break-after: avoid;
+        color: black;
+    }
+
+    .md-typeset p {
+        margin-bottom: 8pt;
+        orphans: 3;
+        widows: 3;
+        color: black;
+    }
+
+    /* Links - show URL for external links */
+    .md-typeset a {
+        color: black;
+        text-decoration: underline;
+    }
+
+    .md-typeset a[href^="http"]:after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        color: #666;
+    }
+
+    /* Code blocks */
+    .md-typeset pre,
+    .md-typeset code {
+        background-color: #f5f5f5 !important;
+        border: 1px solid #ddd !important;
+        color: black !important;
+        font-size: 9pt !important;
+        page-break-inside: avoid;
+    }
+
+    .md-typeset pre {
+        padding: 10pt;
+        margin: 8pt 0;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+
+    .md-typeset code {
+        padding: 2pt 4pt;
+    }
+
+    /* Tables */
+    .md-typeset table {
+        width: 100%;
+        border-collapse: collapse;
+        page-break-inside: avoid;
+        font-size: 10pt;
+        margin: 10pt 0;
+    }
+
+    .md-typeset table th {
+        background-color: #f0f0f0 !important;
+        color: black !important;
+        font-weight: 600;
+        padding: 6pt 8pt;
+        border: 1px solid #ddd !important;
+    }
+
+    .md-typeset table td {
+        padding: 6pt 8pt;
+        border: 1px solid #ddd !important;
+        color: black !important;
+    }
+
+    /* Lists */
+    .md-typeset ul,
+    .md-typeset ol {
+        margin: 8pt 0;
+        padding-left: 20pt;
+    }
+
+    .md-typeset li {
+        margin: 4pt 0;
+        color: black;
+    }
+
+    /* Blockquotes and admonitions */
+    .md-typeset blockquote {
+        border-left: 3pt solid #ddd;
+        padding-left: 12pt;
+        margin: 10pt 0;
+        color: #333;
+        page-break-inside: avoid;
+    }
+
+    .md-typeset .admonition {
+        border: 1px solid #ddd;
+        border-left: 4pt solid #666;
+        padding: 8pt 12pt;
+        margin: 10pt 0;
+        page-break-inside: avoid;
+        background-color: #f9f9f9 !important;
+    }
+
+    .md-typeset .admonition-title {
+        font-weight: 600;
+        margin-bottom: 6pt;
+        color: black;
+    }
+
+    /* Mermaid diagrams - critical for PDF export */
+    .mermaid {
+        page-break-inside: avoid;
+        margin: 15pt 0;
+        padding: 10pt;
+        background: white !important;
+        border: 1px solid #ddd;
+        text-align: center;
+        display: block !important;
+    }
+
+    .mermaid svg {
+        max-width: 100% !important;
+        height: auto !important;
+        display: block !important;
+        margin: 0 auto;
+        background: white !important;
+    }
+    
+    /* Force white backgrounds on all SVG elements */
+    .mermaid svg rect[class*="background"],
+    .mermaid svg .background,
+    .mermaid svg g[class*="background"] rect {
+        fill: white !important;
+    }
+
+    /* Remove filters - use direct color replacement instead */
+    .mermaid {
+        filter: grayscale(100%) !important;
+        -webkit-filter: grayscale(100%) !important;
+    }
+
+    /* Force all backgrounds to white */
+    .mermaid {
+        background: white !important;
+    }
+    
+    .mermaid svg {
+        background: white !important;
+    }
+    
+    /* Ensure diagram canvas/background is white */
+    .mermaid svg > rect:first-child,
+    .mermaid svg > g > rect:first-child {
+        fill: white !important;
+    }
+
+    /* Ensure Mermaid text is visible */
+    .mermaid text,
+    .mermaid tspan {
+        fill: black !important;
+    }
+
+    /* Mermaid diagram nodes - grayscale fills */
+    .mermaid .node rect,
+    .mermaid .node circle,
+    .mermaid .node ellipse,
+    .mermaid .node polygon,
+    .mermaid .node path {
+        stroke: black !important;
+        stroke-width: 1.5px !important;
+        fill: #f5f5f5 !important;
+    }
+
+    /* Different shades for node types */
+    .mermaid .node.primary rect,
+    .mermaid .node.primary circle,
+    .mermaid .node.primary ellipse,
+    .mermaid .node.primary polygon {
+        fill: #e0e0e0 !important;
+    }
+
+    .mermaid .node.secondary rect,
+    .mermaid .node.secondary circle,
+    .mermaid .node.secondary ellipse,
+    .mermaid .node.secondary polygon {
+        fill: #f5f5f5 !important;
+    }
+
+    /* Edges and arrows */
+    .mermaid .edgePath .path {
+        stroke: black !important;
+        stroke-width: 1.5px !important;
+    }
+
+    .mermaid .arrowheadPath {
+        fill: black !important;
+        stroke: black !important;
+    }
+
+    .mermaid .marker {
+        fill: black !important;
+        stroke: black !important;
+    }
+
+    /* Cluster/subgraph backgrounds */
+    .mermaid .cluster rect,
+    .mermaid .cluster-label {
+        fill: #fafafa !important;
+        stroke: #999 !important;
+    }
+
+    /* State diagrams */
+    .mermaid .stateGroup rect {
+        fill: #f5f5f5 !important;
+        stroke: black !important;
+    }
+
+    /* Flowchart specific */
+    .mermaid .flowchart-link {
+        stroke: black !important;
+    }
+
+    /* Sequence diagrams */
+    .mermaid .actor {
+        fill: #f5f5f5 !important;
+        stroke: black !important;
+    }
+
+    .mermaid .messageLine0,
+    .mermaid .messageLine1 {
+        stroke: black !important;
+    }
+
+    /* Class diagrams */
+    .mermaid .classGroup rect {
+        fill: #f5f5f5 !important;
+        stroke: black !important;
+    }
+
+    /* Page breaks */
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+    }
+
+    pre, blockquote, table, img, svg, .mermaid {
+        page-break-inside: avoid;
+    }
+
+    /* Images */
+    img {
+        max-width: 100% !important;
+        height: auto !important;
+        page-break-inside: avoid;
+    }
+
+    /* Horizontal rules */
+    hr {
+        border: none;
+        border-top: 1px solid #ddd;
+        margin: 15pt 0;
+    }
+
+    /* Remove background colors */
+    * {
+        background-color: white !important;
+        box-shadow: none !important;
+    }
+
+    /* Metadata header at document start */
+    .md-typeset h1:first-of-type {
+        margin-top: 0;
+        padding-top: 0;
+    }
+
+    /* Document metadata styling */
+    .md-typeset p strong {
+        color: black;
+    }
+
+    /* Clean up any remaining Material UI elements */
+    .md-typeset__scrollwrap,
+    .md-typeset__table {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    /* Print page numbers */
+    @page {
+        @bottom-right {
+            content: counter(page);
+            font-size: 9pt;
+            color: #666;
+        }
+    }
+
+    /* Ensure proper spacing */
+    .md-typeset > * {
+        max-width: 100%;
+    }
+}
+

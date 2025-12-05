@@ -1,0 +1,723 @@
+---
+alwaysApply: true
+# AI Documentation Framework - Cursor Rules
+
+**Version:** 1.2.0  
+**Last Updated:** 2025-11-05  
+**Author:** Yevhenii Sukhov - CTO, Hygge Software
+
+---
+
+## Core Principles
+
+When creating or updating documentation in this repository, follow these principles to ensure documents are **interesting**, **professional**, and **ISO compliant**.
+
+**ABSOLUTE RULES:**
+
+1. **NO EMOJIS OR ICONS** - Never use emojis, unicode symbols, or decorative characters
+2. **Author flexibility** - Author field should reflect actual document author (not hardcoded)
+3. **Professional tone** - Engaging but formal, conversational but enterprise-ready
+
+---
+
+## 1. Document Structure
+
+### Required Metadata Header
+
+Every document MUST start with this metadata block:
+
+```markdown
+# Document Title
+
+**Document ID:** TYPE-CATEGORY-NUMBER  
+**Version:** MAJOR.MINOR.PATCH  
+**Last Updated:** YYYY-MM-DD  
+**Status:** Active|Draft|Deprecated  
+**Classification:** Public|Internal|Confidential  
+**Owner:** Team or Role Name  
+**Author:** Full Name - Title, Company Name
+
+---
+```
+
+**Important Notes:**
+
+- **Author field** - Replace with actual document author's name, title, and company
+- **Owner field** - Can be a team name (e.g., "Documentation Team") or specific role (e.g., "Security Officer")
+- All metadata fields are REQUIRED for ISO compliance
+
+### Document ID Convention
+
+- `GUIDE-` - User guides and tutorials
+- `DOC-` - General documentation
+- `README-` - Repository root files
+- `ARCH-` - Architecture documents
+- `SPEC-` - Technical specifications
+- `PROC-` - Process documentation
+
+Example: `GUIDE-QUICK-START-001`
+
+### Version Control
+
+Follow semantic versioning:
+- **MAJOR** - Breaking changes or complete rewrites
+- **MINOR** - New sections or significant additions
+- **PATCH** - Small fixes, typo corrections, clarifications
+
+---
+
+## 2. Writing Style: Professional Yet Engaging
+
+### DO Write Like This:
+
+**Active voice, conversational but professional**
+```markdown
+Transform your documentation from afterthought to advantage.
+
+Get your documentation site up and running in under 10 minutes.
+
+Let AI read your specs and generate compliant code.
+```
+
+**Short sentences and paragraphs**
+```markdown
+Documentation shouldn't be boring. Or complicated. Or impossible to maintain.
+
+This framework turns documentation into your team's secret weapon.
+```
+
+**Use concrete examples and scenarios**
+```markdown
+When a PM writes a feature spec, developers can ask AI:
+"Generate a service class for the user authentication flow described in AUTH-SPEC-001"
+```
+
+**Address the reader directly**
+```markdown
+You'll need Git, Python 3.8+, and about 10 minutes.
+
+Let's build something great.
+```
+
+### DON'T Write Like This:
+
+**Passive voice, academic tone**
+```markdown
+The documentation framework can be utilized to facilitate...
+```
+
+**Long, complex sentences**
+```markdown
+This framework, which has been designed with enterprise-grade features and AI integration capabilities, provides a comprehensive solution for organizations seeking to implement documentation systems that comply with various international standards including ISO 9001:2015 and ISO/IEC 27001:2013 while maintaining ease of use.
+```
+
+**Vague descriptions**
+```markdown
+This tool is useful for many purposes.
+```
+
+---
+
+## 3. Formatting Guidelines
+
+### NO Emojis or Icons
+
+**CRITICAL RULE: NEVER use emojis, icons, or unicode symbols in documentation.**
+
+This includes but is not limited to:
+- Emojis (rocket, checkmark, warning, etc.)
+- Unicode symbols (arrows, bullets, special characters)
+- Icon fonts or icon libraries
+- Decorative unicode characters
+
+**Never use:**
+```markdown
+Quick Start with rocket emoji
+Documentation with pencil emoji
+Requirements with checkmark emoji
+Warning with warning emoji
+```
+
+**Use plain text:**
+```markdown
+Quick Start
+Documentation
+Requirements
+Warning
+```
+
+### Use Admonitions for Emphasis
+
+```markdown
+!!! note "Important"
+    Keep README.md and docs/index.md synchronized.
+
+!!! warning "Security"
+    Never commit your Personal Access Token to version control.
+
+!!! tip "Pro Tip"
+    Use feature branches to organize complex documentation updates.
+```
+
+### Code Blocks with Context
+
+Always explain what the code does BEFORE showing it:
+
+```markdown
+Configure MkDocs with these essential settings:
+
+```yaml
+site_name: Your Project Name
+theme:
+  name: material
+```
+```
+
+### Lists: Keep Them Scannable
+
+```markdown
+You'll need:
+
+- Git - Version control
+- Python 3.8+ - Programming language
+- GitHub Account - For hosting
+- 5-10 minutes - Your time
+```
+
+---
+
+## 4. ISO 9001:2015 Compliance
+
+### Document Control Requirements
+
+Every document must be:
+
+1. **Identifiable** - Unique Document ID
+2. **Versioned** - Semantic versioning (MAJOR.MINOR.PATCH)
+3. **Dated** - Last Updated field
+4. **Classified** - Public/Internal/Confidential
+5. **Owned** - Clear ownership assignment
+6. **Authorized** - Author information
+
+### Change Management
+
+When updating documents:
+
+1. Update the **Version** number
+2. Update the **Last Updated** date
+3. Document changes in git commit messages
+4. Use descriptive commit messages:
+   ```
+   docs: Add GitHub MCP setup instructions
+   
+   - Create new guide for MCP configuration
+   - Add step-by-step setup process
+   - Include security best practices
+   
+   Classification: Public
+   ```
+
+---
+
+## 5. ISO/IEC 27001:2013 Compliance
+
+### Security Considerations
+
+Always include security guidance where applicable:
+
+```markdown
+## Security Best Practices
+
+- Store tokens in secure location (`.cursor/mcp.json`)
+- Use minimum required permissions
+- Never commit credentials to version control
+- Rotate tokens every 90 days
+- Review token usage regularly
+```
+
+### Access Control
+
+Classify documents appropriately:
+
+- **Public** - Can be shared externally
+- **Internal** - Company employees only
+- **Confidential** - Restricted access
+- **Restricted** - Named individuals only
+
+---
+
+## 6. GDPR Compliance
+
+### Personal Data Handling
+
+When documenting systems that handle personal data:
+
+```markdown
+## Data Protection
+
+This system processes:
+
+- **Personal Data:** User names, email addresses
+- **Legal Basis:** Consent (GDPR Art. 6.1.a)
+- **Retention Period:** 2 years after last activity
+- **Data Subject Rights:** Access, rectification, erasure
+
+For privacy concerns, contact: privacy@company.com
+```
+
+### Privacy by Design
+
+Include privacy considerations:
+
+```markdown
+## Privacy Features
+
+- User consent management
+- Data minimization principles
+- Right to be forgotten implementation
+- Data portability support
+```
+
+---
+
+## 7. Document Structure Templates
+
+### Guide Structure
+
+```markdown
+# Guide Title
+
+[Metadata Block]
+
+---
+
+Brief hook explaining what this guide does.
+
+---
+
+## What You'll Need
+
+- Requirement 1 - Brief description
+- Requirement 2 - Brief description
+
+## What You'll Get
+
+After completing this guide:
+
+- Benefit 1
+- Benefit 2
+
+## Step 1: [Action Verb] [Noun]
+
+Brief explanation of why this step matters.
+
+### Substep
+
+Instructions here.
+
+```language
+code example
+```
+
+## Troubleshooting
+
+### Problem: [Issue]
+
+**Solution:** Steps to resolve.
+
+## Next Steps
+
+- Link to related guide
+- Link to advanced topic
+
+---
+
+## Document Control
+
+[ISO compliance footer]
+```
+
+### Architecture Document Structure
+
+```markdown
+# Architecture Document
+
+[Metadata Block]
+
+---
+
+## Overview
+
+High-level summary of the system.
+
+## Business Context
+
+Why this architecture exists.
+
+## Technical Requirements
+
+- Requirement 1
+- Requirement 2
+
+## Architecture Decisions
+
+### Decision 1: [Title]
+
+**Context:** Situation requiring decision
+
+**Options Considered:**
+1. Option A - Pros and cons
+2. Option B - Pros and cons
+
+**Decision:** Chosen option
+
+**Rationale:** Why this option
+
+**Consequences:** Impact of decision
+
+## System Components
+
+### Component Name
+
+**Purpose:** What it does
+
+**Technology:** Stack used
+
+**Interfaces:** How it connects
+
+## Data Flow
+
+```mermaid
+graph LR
+    A[Component A] --> B[Component B]
+```
+
+## Security Architecture
+
+Controls and measures.
+
+## Compliance Mapping
+
+- ISO 9001:2015 Section X.Y - Addressed by Component Z
+
+---
+
+## Document Control
+
+[ISO compliance footer]
+```
+
+---
+
+## 8. Mermaid Diagrams
+
+### Use Professional Colors
+
+Use calm, professional color palette:
+
+```markdown
+```mermaid
+graph TD
+    A[Start] --> B[Process]
+    B --> C[End]
+    
+    style A fill:#5b7c99,color:#fff
+    style B fill:#8b7355,color:#fff
+    style C fill:#5a8f7b,color:#fff
+```
+```
+
+### Color Palette
+
+- Primary: `#5b7c99` (slate blue)
+- Success: `#5a8f7b` (sage green)
+- Warning: `#8b7355` (warm brown)
+- Info: `#7d6b91` (muted purple)
+- Neutral: `#6c8ba3` (steel blue)
+
+### Diagram Best Practices
+
+- Keep diagrams simple and focused
+- Label all connections clearly
+- Use consistent styling
+- Add brief caption explaining the diagram
+
+---
+
+## 9. Link Management
+
+### Internal Links
+
+**In docs/*.md files** (for MkDocs site):
+```markdown
+[Quick Start](guides/quick-start.md)
+[Documentation Standards](guides/documentation-standards.md)
+```
+
+**In README.md** (for GitHub):
+```markdown
+[Quick Start](docs/guides/quick-start.md)
+[Documentation Standards](docs/guides/documentation-standards.md)
+```
+
+### README.md and docs/index.md Synchronization
+
+These files should be identical in content but different in links:
+
+- **README.md** - Uses repository paths to actual files
+- **docs/index.md** - Uses relative paths for MkDocs
+
+---
+
+## 10. Commit Message Standards
+
+### Format
+
+```
+<type>: <subject>
+
+<body>
+
+Classification: <level>
+```
+
+### Types
+
+- `docs:` - Documentation changes
+- `feat:` - New feature/section
+- `fix:` - Corrections and fixes
+- `style:` - Formatting changes
+- `refactor:` - Restructuring without content change
+- `chore:` - Maintenance tasks
+
+### Example
+
+```
+docs: Add troubleshooting section to MCP setup guide
+
+- Add common GitHub API errors
+- Include token permission issues
+- Provide step-by-step resolution
+
+Classification: Public
+```
+
+---
+
+## 11. AI Assistant Integration
+
+### Writing for AI Context
+
+When creating documentation that AI assistants will read:
+
+1. **Be explicit about requirements**
+   ```markdown
+   The authentication service MUST use OAuth 2.0 with PKCE extension.
+   ```
+
+2. **Include complete examples**
+   ```markdown
+   Example request:
+   ```json
+   {
+     "username": "user@example.com",
+     "grant_type": "authorization_code"
+   }
+   ```
+   ```
+
+3. **Document constraints clearly**
+   ```markdown
+   Constraints:
+   - Maximum file size: 10MB
+   - Supported formats: PDF, DOCX, TXT
+   - Processing timeout: 30 seconds
+   ```
+
+4. **Link to related documents**
+   ```markdown
+   For API authentication details, see [AUTH-SPEC-001](../specs/authentication.md).
+   ```
+
+---
+
+## 12. Quality Checklist
+
+Before committing any documentation, verify:
+
+- [ ] Metadata block is complete and correct
+- [ ] Version number incremented appropriately
+- [ ] Last Updated date is current
+- [ ] No emojis or icons present
+- [ ] Writing is active voice and engaging
+- [ ] Code examples are complete and tested
+- [ ] Diagrams use professional color palette
+- [ ] Links are correct (relative for docs/, repository paths for README.md)
+- [ ] Security considerations included (if applicable)
+- [ ] Privacy considerations included (if applicable)
+- [ ] Document ID is unique
+- [ ] Classification is appropriate
+- [ ] Commit message follows standards
+
+---
+
+## 13. Accessibility Standards
+
+### Language
+
+- Use plain language (avoid jargon)
+- Define acronyms on first use
+- Keep sentences under 25 words
+- Use simple vocabulary
+
+### Structure
+
+- Use heading hierarchy (H1 → H2 → H3)
+- Keep paragraphs short (3-5 lines)
+- Use lists for scannable content
+- Add descriptive link text
+
+### Visual
+
+- Provide alt text for diagrams (in captions)
+- Ensure sufficient color contrast in diagrams
+- Don't rely solely on color to convey meaning
+
+---
+
+## 14. Review Process
+
+### Self-Review
+
+1. Read document aloud - Does it flow?
+2. Check all links - Do they work?
+3. Test all code examples - Do they execute?
+4. Review with fresh eyes - Wait 1 hour, re-read
+
+### Peer Review
+
+Request review for:
+- New documents
+- Major version changes
+- Architecture decisions
+- Security-related content
+
+---
+
+## 15. Continuous Improvement
+
+### Document Metrics
+
+Track:
+- Time to complete tutorials
+- User feedback on clarity
+- Most visited pages
+- Search terms used
+
+### Iterate Based on Feedback
+
+When users report confusion:
+1. Update immediately
+2. Increment version
+3. Add clarification or example
+4. Document change in git commit
+
+---
+
+## Example: Before and After
+
+### Before (Boring, Non-Compliant)
+
+```markdown
+# Installation
+
+To install the software, you need to clone the repository and install dependencies.
+
+```
+git clone repo
+pip install -r requirements.txt
+```
+
+Done!
+```
+
+### After (Engaging, Professional, ISO-Compliant)
+
+```markdown
+# Quick Start Guide
+
+**Document ID:** GUIDE-QUICK-START-001  
+**Version:** 1.0.0  
+**Last Updated:** 2025-11-05  
+**Status:** Active  
+**Classification:** Public  
+**Owner:** Documentation Team  
+**Author:** Yevhenii Sukhov - CTO, Hygge Software
+
+---
+
+Get your documentation site up and running in under 10 minutes.
+
+---
+
+## What You'll Need
+
+- Git - Version control
+- Python 3.8+ - Programming language  
+- 5-10 minutes - Your time
+
+## Step 1: Get the Code
+
+Clone the repository to your local machine:
+
+```bash
+git clone https://github.com/Hygge-soft/ai-docs-framework.git
+cd ai-docs-framework
+```
+
+## Step 2: Install Dependencies
+
+Install required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+This installs MkDocs and all necessary plugins.
+
+## Next Steps
+
+- [Configure Your Site](configuration.md)
+- [Write Your First Document](first-document.md)
+
+---
+
+## Document Control
+
+**Compliance:** ISO 9001:2015 (Quality Management), ISO/IEC 27001:2013 (Information Security)
+
+**Review Cycle:** Quarterly  
+**Next Review:** 2025-02-05
+```
+
+---
+
+## Need Help?
+
+For questions about these documentation standards:
+
+- Open an issue on GitHub
+- Contact: Yevhenii Sukhov - CTO, Hygge Software
+
+---
+
+**Document Control:**
+
+This rule file follows the standards it defines. It's meta like that.
+
+**Compliance:** ISO 9001:2015, ISO/IEC 27001:2013, GDPR  
+**Review Cycle:** Quarterly  
+**Next Review:** 2026-02-05
+
+
+---
