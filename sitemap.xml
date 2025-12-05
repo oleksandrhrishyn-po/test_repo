@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://hygge-soft.github.io/ai-docs-framework/</loc>
+         <lastmod>2025-12-05</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://hygge-soft.github.io/ai-docs-framework/guides/documentation-standards/</loc>
+         <lastmod>2025-12-05</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://hygge-soft.github.io/ai-docs-framework/guides/github-mcp-setup/</loc>
+         <lastmod>2025-12-05</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://hygge-soft.github.io/ai-docs-framework/guides/quick-start/</loc>
+         <lastmod>2025-12-05</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+</urlset>

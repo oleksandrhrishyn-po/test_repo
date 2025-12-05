@@ -1,0 +1,1736 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="AI-powered documentation framework for enterprise projects with ISO & GDPR compliance">
+      
+      
+        <meta name="author" content="Yevhenii Sukhov - CTO, Hygge Software">
+      
+      
+        <link rel="canonical" href="https://hygge-soft.github.io/ai-docs-framework/guides/quick-start/">
+      
+      
+        <link rel="prev" href="../..">
+      
+      
+        <link rel="next" href="../github-mcp-setup/">
+      
+      
+      <link rel="icon" href="../../_theme/assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.5.3, mkdocs-material-9.5.3">
+    
+    
+      
+        <title>Quick Start - AI Documentation Framework</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.50c56a3b.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/timeago.css">
+    
+      <link rel="stylesheet" href="../../_theme/stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quick-start-guide" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="AI Documentation Framework" class="md-header__button md-logo" aria-label="AI Documentation Framework" data-md-component="logo">
+      
+  <img src="../../_theme/assets/logo-light.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI Documentation Framework
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quick Start
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69Z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12c0-2.42-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69Z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var media,input,key,value,palette=__md_get("__palette");if(palette&&palette.color){"(prefers-color-scheme)"===palette.color.media&&(media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']"),palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent"));for([key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7 0-.24-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91 1.61 0 2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08Z"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Hygge-soft/ai-docs-framework" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Hygge-soft/ai-docs-framework
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  Guides
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../templates/release-signoff-template/" class="md-tabs__link">
+          
+  
+  Templates
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AI Documentation Framework" class="md-nav__button md-logo" aria-label="AI Documentation Framework" data-md-component="logo">
+      
+  <img src="../../_theme/assets/logo-light.svg" alt="logo">
+
+    </a>
+    AI Documentation Framework
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Hygge-soft/ai-docs-framework" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Hygge-soft/ai-docs-framework
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+      
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Guides
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Guides
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Quick Start
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-youll-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      What You'll Need
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-1-get-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 1: Get the Code
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 1: Get the Code">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-as-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use as Template
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-2-install-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 2: Install &amp; Run
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-3-make-it-yours" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 3: Make It Yours
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 3: Make It Yours">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#update-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Update Configuration
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#customize-branding" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customize Branding
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit-content" class="md-nav__link">
+    <span class="md-ellipsis">
+      Edit Content
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-4-add-new-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 4: Add New Pages
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-5-apply-documentation-standards" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 5: Apply Documentation Standards
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 5: Apply Documentation Standards">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-are-cursor-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Are Cursor Rules?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copy-the-rules-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      Copy the Rules File
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-its-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verify It's Working
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-the-rules-include" class="md-nav__link">
+    <span class="md-ellipsis">
+      What the Rules Include
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#full-standards-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Full Standards Reference
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-6-protect-your-main-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 6: Protect Your Main Branch
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-7-connect-cursor-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 7: Connect Cursor AI
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 7: Connect Cursor AI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-you-get" class="md-nav__link">
+    <span class="md-ellipsis">
+      What You Get
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quick-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quick Setup
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verify-everything-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verify Everything Works
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-issues" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common Issues
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Issues">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#python-not-found" class="md-nav__link">
+    <span class="md-ellipsis">
+      Python not found?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#port-8000-already-in-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      Port 8000 already in use?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#github-pages-not-loading" class="md-nav__link">
+    <span class="md-ellipsis">
+      GitHub Pages not loading?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#build-failing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Build failing?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's Next?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What's Next?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#learn-the-standards" class="md-nav__link">
+    <span class="md-ellipsis">
+      Learn the Standards
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#customize-your-theme" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customize Your Theme
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#invite-your-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      Invite Your Team
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#need-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Need Help?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#document-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      Document Control
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../github-mcp-setup/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    GitHub MCP Setup
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../documentation-standards/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Documentation Standards
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+      
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Templates
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Templates
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../templates/release-signoff-template/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Release Sign-Off
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-youll-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      What You'll Need
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-1-get-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 1: Get the Code
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 1: Get the Code">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-as-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use as Template
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-2-install-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 2: Install &amp; Run
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-3-make-it-yours" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 3: Make It Yours
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 3: Make It Yours">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#update-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Update Configuration
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#customize-branding" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customize Branding
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit-content" class="md-nav__link">
+    <span class="md-ellipsis">
+      Edit Content
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-4-add-new-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 4: Add New Pages
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-5-apply-documentation-standards" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 5: Apply Documentation Standards
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 5: Apply Documentation Standards">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-are-cursor-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Are Cursor Rules?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copy-the-rules-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      Copy the Rules File
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verify-its-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verify It's Working
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-the-rules-include" class="md-nav__link">
+    <span class="md-ellipsis">
+      What the Rules Include
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#full-standards-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Full Standards Reference
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-6-protect-your-main-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 6: Protect Your Main Branch
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-7-connect-cursor-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 7: Connect Cursor AI
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step 7: Connect Cursor AI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-you-get" class="md-nav__link">
+    <span class="md-ellipsis">
+      What You Get
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quick-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quick Setup
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verify-everything-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verify Everything Works
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-issues" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common Issues
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Issues">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#python-not-found" class="md-nav__link">
+    <span class="md-ellipsis">
+      Python not found?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#port-8000-already-in-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      Port 8000 already in use?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#github-pages-not-loading" class="md-nav__link">
+    <span class="md-ellipsis">
+      GitHub Pages not loading?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#build-failing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Build failing?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's Next?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What's Next?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#learn-the-standards" class="md-nav__link">
+    <span class="md-ellipsis">
+      Learn the Standards
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#customize-your-theme" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customize Your Theme
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#invite-your-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      Invite Your Team
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#need-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Need Help?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#document-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      Document Control
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+  
+
+
+<h1 id="quick-start-guide">Quick Start Guide<a class="headerlink" href="#quick-start-guide" title="Anchor link to this section">&para;</a></h1>
+<p><strong>Document ID:</strong> GUIDE-QUICK-START-001<br />
+<strong>Version:</strong> 2.4.0<br />
+<strong>Last Updated:</strong> 2025-11-10<br />
+<strong>Status:</strong> Active<br />
+<strong>Classification:</strong> Public<br />
+<strong>Owner:</strong> Hygge Software<br />
+<strong>Author:</strong> Yevhenii Sukhov - CTO, Hygge Software</p>
+<hr />
+<p>Get your documentation site up and running in under 10 minutes.</p>
+<hr />
+<h2 id="what-youll-need">What You'll Need<a class="headerlink" href="#what-youll-need" title="Anchor link to this section">&para;</a></h2>
+<ul>
+<li><strong>Git</strong> - Version control</li>
+<li><strong>Python 3.8+</strong> - Programming language</li>
+<li><strong>GitHub Account</strong> - For hosting</li>
+<li><strong>Cursor IDE</strong> - AI-powered code editor</li>
+<li><strong>5-10 minutes</strong> - Your time</li>
+</ul>
+<p>That's it! Let's build something great.</p>
+<hr />
+<h2 id="step-1-get-the-code">Step 1: Get the Code<a class="headerlink" href="#step-1-get-the-code" title="Anchor link to this section">&para;</a></h2>
+<h3 id="use-as-template">Use as Template<a class="headerlink" href="#use-as-template" title="Anchor link to this section">&para;</a></h3>
+<p>Visit <a href="https://github.com/Hygge-soft/ai-docs-framework">github.com/Hygge-soft/ai-docs-framework</a> and click <strong>Use this template</strong> in the top-right corner.</p>
+<p>Create your new repository:</p>
+<ol>
+<li>Choose a repository name (e.g., <code>myproject-docs</code>)</li>
+<li>Add a description</li>
+<li>Select <strong>Private</strong> or <strong>Public</strong></li>
+<li>Click <strong>Create repository from template</strong></li>
+</ol>
+<p>Then clone your new repository:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>git<span class="w"> </span>clone<span class="w"> </span>git@github.com:YOUR-USERNAME/YOUR-PROJECT-docs.git
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">cd</span><span class="w"> </span>YOUR-PROJECT-docs
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Template vs Fork</p>
+<p>Using the template creates a fresh repository with a clean git history, perfect for starting your own documentation project.</p>
+</div>
+<hr />
+<h2 id="step-2-install-run">Step 2: Install &amp; Run<a class="headerlink" href="#step-2-install-run" title="Anchor link to this section">&para;</a></h2>
+<p>Install dependencies:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+</span></code></pre></div>
+<p>Start the development server:</p>
+<p><strong>Windows:</strong>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">.\</span><span class="n">run</span><span class="p">.</span><span class="n">ps1</span>
+</span></code></pre></div></p>
+<p><strong>Mac/Linux:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>./run.sh
+</span></code></pre></div></p>
+<p><strong>All platforms:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>mkdocs<span class="w"> </span>serve
+</span></code></pre></div></p>
+<p>Open <a href="http://127.0.0.1:8000">http://127.0.0.1:8000</a> in your browser. </p>
+<div class="admonition success">
+<p class="admonition-title">You're Live!</p>
+<p>Your documentation site is now running locally. Any changes you make will auto-refresh in the browser.</p>
+</div>
+<hr />
+<h2 id="step-3-make-it-yours">Step 3: Make It Yours<a class="headerlink" href="#step-3-make-it-yours" title="Anchor link to this section">&para;</a></h2>
+<h3 id="update-configuration">Update Configuration<a class="headerlink" href="#update-configuration" title="Anchor link to this section">&para;</a></h3>
+<p>Edit <code>mkdocs.yml</code> and change these lines:</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">site_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Your Project Name</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nt">site_url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://your-username.github.io/your-project-docs/</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nt">repo_url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://github.com/your-username/your-project-docs</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nt">copyright</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Copyright &amp;copy; 2025 Your Organization</span>
+</span></code></pre></div>
+<h3 id="customize-branding">Customize Branding<a class="headerlink" href="#customize-branding" title="Anchor link to this section">&para;</a></h3>
+<p>Replace your logo and favicon:</p>
+<ul>
+<li>Add your logo: <code>docs/_theme/assets/logo-light.svg</code> (and <code>logo-dark.svg</code> for dark mode)</li>
+<li>Add your favicon: <code>docs/_theme/assets/favicon.png</code></li>
+</ul>
+<h3 id="edit-content">Edit Content<a class="headerlink" href="#edit-content" title="Anchor link to this section">&para;</a></h3>
+<p>Start with the homepage at <code>docs/index.md</code>:</p>
+<div class="language-markdown highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="gh"># Welcome to My Project</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>This is where your project documentation lives.
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="gu">## Getting Started</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>Let me show you around...
+</span></code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">README.md and index.md</p>
+<p>Keep <code>README.md</code> and <code>docs/index.md</code> identical. They serve different purposes:</p>
+<ul>
+<li><code>README.md</code> - Shown on GitHub repository homepage</li>
+<li><code>docs/index.md</code> - Documentation site homepage</li>
+</ul>
+<p><strong>Important:</strong> Use different link formats in each file:</p>
+<ul>
+<li><code>README.md</code> - Use repository paths: <code>docs/guides/quick-start.md</code></li>
+<li><code>docs/index.md</code> - Use relative paths: <code>guides/quick-start.md</code></li>
+</ul>
+<p>Both files have identical content but different link paths for their viewing context (GitHub repository vs. MkDocs site).</p>
+</div>
+<p>Save the file and watch your browser auto-refresh.</p>
+<hr />
+<h2 id="step-4-add-new-pages">Step 4: Add New Pages<a class="headerlink" href="#step-4-add-new-pages" title="Anchor link to this section">&para;</a></h2>
+<p>Create a new document:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>mkdir<span class="w"> </span>-p<span class="w"> </span>docs/guides
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>touch<span class="w"> </span>docs/guides/user-guide.md
+</span></code></pre></div>
+<p>Add content:</p>
+<div class="language-markdown highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="gh"># User Guide</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="gu">## Introduction</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>Welcome to the user guide...
+</span></code></pre></div>
+<p>Update navigation in <code>mkdocs.yml</code>:</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nt">nav</span><span class="p">:</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">Home</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">index.md</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">Guides</span><span class="p">:</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">Quick Start</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">guides/quick-start.md</span>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">User Guide</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">guides/user-guide.md</span><span class="w">  </span><span class="c1"># Your new page</span>
+</span></code></pre></div>
+<div class="admonition info">
+<p class="admonition-title">Navigation Tips</p>
+<p>Keep your navigation simple. Users should find what they need in 2-3 clicks maximum.</p>
+</div>
+<hr />
+<h2 id="step-5-apply-documentation-standards">Step 5: Apply Documentation Standards<a class="headerlink" href="#step-5-apply-documentation-standards" title="Anchor link to this section">&para;</a></h2>
+<p>Want Cursor AI to automatically follow your documentation standards? Add the included Cursor Rules!</p>
+<h3 id="what-are-cursor-rules">What Are Cursor Rules?<a class="headerlink" href="#what-are-cursor-rules" title="Anchor link to this section">&para;</a></h3>
+<p>Cursor Rules are configuration files that guide your AI assistant to follow specific coding and documentation standards. This ensures consistency across your entire project.</p>
+<h3 id="copy-the-rules-file">Copy the Rules File<a class="headerlink" href="#copy-the-rules-file" title="Anchor link to this section">&para;</a></h3>
+<p>The framework includes a pre-configured rules file with all documentation standards.</p>
+<p><strong>Windows PowerShell:</strong>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="nb">Copy-Item</span> <span class="s2">&quot;.cursor\documentation-framework.mdc&quot;</span> <span class="s2">&quot;.cursorrules&quot;</span>
+</span></code></pre></div></p>
+<p><strong>Mac/Linux:</strong>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>cp<span class="w"> </span>.cursor/documentation-framework.mdc<span class="w"> </span>.cursorrules
+</span></code></pre></div></p>
+<p>This copies the comprehensive documentation standards into your project's Cursor configuration.</p>
+<div class="admonition note">
+<p class="admonition-title">Alternative Method</p>
+<p>You can also manually copy the file using your file explorer or IDE.</p>
+</div>
+<h3 id="verify-its-working">Verify It's Working<a class="headerlink" href="#verify-its-working" title="Anchor link to this section">&para;</a></h3>
+<p>Restart Cursor to load the new rules, then test them:</p>
+<p>Ask Cursor:</p>
+<blockquote>
+<p>"Create a new user guide following the project documentation standards"</p>
+</blockquote>
+<p>Cursor will automatically:
+- Add proper metadata headers
+- Follow ISO compliance requirements
+- Use professional tone without emojis
+- Apply correct versioning</p>
+<h3 id="what-the-rules-include">What the Rules Include<a class="headerlink" href="#what-the-rules-include" title="Anchor link to this section">&para;</a></h3>
+<p>The rules file covers:
+- Required metadata format
+- Document ID conventions
+- Writing style guidelines
+- Version control standards
+- Commit message format
+- ISO compliance requirements</p>
+<h3 id="full-standards-reference">Full Standards Reference<a class="headerlink" href="#full-standards-reference" title="Anchor link to this section">&para;</a></h3>
+<p>For complete documentation standards details, see:
+- <a href="../documentation-standards/">Documentation Standards Guide</a></p>
+<hr />
+<h2 id="step-6-protect-your-main-branch">Step 6: Protect Your Main Branch<a class="headerlink" href="#step-6-protect-your-main-branch" title="Anchor link to this section">&para;</a></h2>
+<p>Keep your <code>main</code> branch clean and safe:</p>
+<ol>
+<li>Go to <strong>Settings</strong> → <strong>Branches</strong></li>
+<li>Click <strong>"Add branch protection rule"</strong></li>
+<li>Branch pattern: <code>main</code></li>
+<li>Enable these options:</li>
+<li>Require a pull request before merging</li>
+<li>Require approvals</li>
+<li>Require status checks to pass</li>
+<li>Click <strong>Save</strong></li>
+</ol>
+<p>Now all changes must go through pull requests. This keeps your documentation clean and reviewed!</p>
+<hr />
+<h2 id="step-7-connect-cursor-ai">Step 7: Connect Cursor AI<a class="headerlink" href="#step-7-connect-cursor-ai" title="Anchor link to this section">&para;</a></h2>
+<p>Want to manage GitHub from your AI assistant? Set up GitHub MCP!</p>
+<h3 id="what-you-get">What You Get<a class="headerlink" href="#what-you-get" title="Anchor link to this section">&para;</a></h3>
+<ul>
+<li>Create pull requests with natural language</li>
+<li>Browse repository files</li>
+<li>Manage issues and branches</li>
+<li>Search code instantly</li>
+</ul>
+<h3 id="quick-setup">Quick Setup<a class="headerlink" href="#quick-setup" title="Anchor link to this section">&para;</a></h3>
+<ol>
+<li>Generate a GitHub Personal Access Token</li>
+<li>Add this to your Cursor <code>mcp.json</code>:</li>
+</ol>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="p">{</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">    </span><span class="nt">&quot;github&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">      </span><span class="nt">&quot;url&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;https://api.githubcopilot.com/mcp/&quot;</span><span class="p">,</span>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">      </span><span class="nt">&quot;headers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="w">        </span><span class="nt">&quot;Authorization&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Bearer YOUR_TOKEN&quot;</span>
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="w">      </span><span class="p">}</span>
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="p">}</span>
+</span></code></pre></div>
+<ol>
+<li>Restart Cursor</li>
+</ol>
+<p><strong>Full instructions:</strong> <a href="../github-mcp-setup/">GitHub MCP Setup Guide</a></p>
+<hr />
+<h2 id="verify-everything-works">Verify Everything Works<a class="headerlink" href="#verify-everything-works" title="Anchor link to this section">&para;</a></h2>
+<p>Quick checklist to ensure everything is running smoothly:</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Local server starts without errors</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Site loads at <code>http://127.0.0.1:8000</code></li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Navigation works</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Search returns results</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Theme toggle switches light/dark mode</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> GitHub Actions completes successfully</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Published site is accessible</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Mobile view looks good</li>
+</ul>
+<div class="admonition success">
+<p class="admonition-title">All Done!</p>
+<p>Your documentation site is ready to grow with your project!</p>
+</div>
+<hr />
+<h2 id="common-issues">Common Issues<a class="headerlink" href="#common-issues" title="Anchor link to this section">&para;</a></h2>
+<h3 id="python-not-found">Python not found?<a class="headerlink" href="#python-not-found" title="Anchor link to this section">&para;</a></h3>
+<p><strong>Windows:</strong> Reinstall Python and check "Add to PATH"</p>
+<p><strong>Mac:</strong> <code>brew install python3</code></p>
+<p><strong>Linux:</strong> <code>sudo apt-get install python3 python3-pip</code></p>
+<h3 id="port-8000-already-in-use">Port 8000 already in use?<a class="headerlink" href="#port-8000-already-in-use" title="Anchor link to this section">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>mkdocs<span class="w"> </span>serve<span class="w"> </span>-a<span class="w"> </span><span class="m">127</span>.0.0.1:8001
+</span></code></pre></div>
+<h3 id="github-pages-not-loading">GitHub Pages not loading?<a class="headerlink" href="#github-pages-not-loading" title="Anchor link to this section">&para;</a></h3>
+<ul>
+<li>Wait 5-10 minutes after first deployment</li>
+<li>Check <strong>Settings</strong> → <strong>Pages</strong> configuration</li>
+<li>Verify <code>gh-pages</code> branch exists</li>
+<li>Clear your browser cache</li>
+</ul>
+<h3 id="build-failing">Build failing?<a class="headerlink" href="#build-failing" title="Anchor link to this section">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>mkdocs<span class="w"> </span>build<span class="w"> </span>--verbose<span class="w"> </span>--strict
+</span></code></pre></div>
+<p>Check the error messages and fix any broken links or syntax issues.</p>
+<hr />
+<h2 id="whats-next">What's Next?<a class="headerlink" href="#whats-next" title="Anchor link to this section">&para;</a></h2>
+<h3 id="learn-the-standards">Learn the Standards<a class="headerlink" href="#learn-the-standards" title="Anchor link to this section">&para;</a></h3>
+<p>Read the <a href="../documentation-standards/">Documentation Standards</a> to understand:</p>
+<ul>
+<li>How to write great documentation</li>
+<li>Markdown best practices</li>
+<li>Quality guidelines</li>
+<li>Compliance requirements</li>
+</ul>
+<h3 id="customize-your-theme">Customize Your Theme<a class="headerlink" href="#customize-your-theme" title="Anchor link to this section">&para;</a></h3>
+<p>Material for MkDocs has tons of options. Check out:</p>
+<ul>
+<li><a href="https://squidfunk.github.io/mkdocs-material/">Material Theme Docs</a></li>
+<li><a href="https://www.mkdocs.org/">MkDocs Documentation</a></li>
+</ul>
+<h3 id="invite-your-team">Invite Your Team<a class="headerlink" href="#invite-your-team" title="Anchor link to this section">&para;</a></h3>
+<p>Go to <strong>Settings</strong> → <strong>Collaborators</strong> and add team members.</p>
+<hr />
+<h2 id="need-help">Need Help?<a class="headerlink" href="#need-help" title="Anchor link to this section">&para;</a></h2>
+<ul>
+<li><strong>Found a bug?</strong> <a href="https://github.com/Hygge-soft/ai-docs-framework/issues">Open an issue</a></li>
+<li><strong>Have questions?</strong> <a href="https://github.com/Hygge-soft/ai-docs-framework/discussions">Start a discussion</a></li>
+<li><strong>Want to learn more?</strong> Check out the <a href="https://github.com/mkdocs/mkdocs/discussions">MkDocs Community</a></li>
+</ul>
+<hr />
+<h2 id="document-control">Document Control<a class="headerlink" href="#document-control" title="Anchor link to this section">&para;</a></h2>
+<p>This document is maintained in accordance with:</p>
+<ul>
+<li><strong>ISO 9001:2015</strong> - Quality Management Systems (Section 7.5: Documented Information)</li>
+<li><strong>ISO/IEC 27001:2013</strong> - Information Security Management (A.12.1: Operational Procedures)</li>
+</ul>
+<p><strong>Change History:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Date</th>
+<th>Author</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.4.0</td>
+<td>2025-11-10</td>
+<td>Documentation Team</td>
+<td>Change from fork to template repository approach</td>
+</tr>
+<tr>
+<td>2.3.1</td>
+<td>2025-11-06</td>
+<td>Documentation Team</td>
+<td>Add Cursor IDE to requirements section</td>
+</tr>
+<tr>
+<td>2.3.0</td>
+<td>2025-11-05</td>
+<td>Documentation Team</td>
+<td>Add section on applying cursor rules for documentation standards</td>
+</tr>
+<tr>
+<td>2.2.2</td>
+<td>2025-11-05</td>
+<td>Documentation Team</td>
+<td>Add note about different link formats in README vs index</td>
+</tr>
+<tr>
+<td>2.2.1</td>
+<td>2025-11-05</td>
+<td>Documentation Team</td>
+<td>Add note about README.md and index.md synchronization</td>
+</tr>
+<tr>
+<td>2.2.0</td>
+<td>2025-11-05</td>
+<td>Documentation Team</td>
+<td>Remove deployment section for future addition</td>
+</tr>
+<tr>
+<td>2.1.0</td>
+<td>2025-11-05</td>
+<td>Documentation Team</td>
+<td>Remove emojis and icons for professional appearance</td>
+</tr>
+<tr>
+<td>2.0.0</td>
+<td>2025-11-05</td>
+<td>Documentation Team</td>
+<td>Simplified guide, improved readability</td>
+</tr>
+<tr>
+<td>1.0.0</td>
+<td>2025-11-04</td>
+<td>Documentation Team</td>
+<td>Initial release</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Review Cycle:</strong> Quarterly (every 3 months)<br />
+<strong>Next Review Date:</strong> 2026-02-05</p>
+<hr />
+<p><strong>Document Status:</strong> Active and Maintained</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1-2.1-2M12.5 7v5.2l4 2.4-1 1L11 13V7h1.5M11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2v1.8Z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago"><span class="timeago" datetime="2025-12-05T09:11:43+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2025-12-05</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3h-2Z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago"><span class="timeago" datetime="2025-12-05T09:11:43+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2025-12-05</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var tab,labels=set.querySelector(".tabbed-labels");for(tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../.." class="md-footer__link md-footer__link--prev" aria-label="Previous: Home">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Home
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../github-mcp-setup/" class="md-footer__link md-footer__link--next" aria-label="Next: GitHub MCP Setup">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                GitHub MCP Setup
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4Z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Hygge Software
+    </div>
+  
+  
+</div>
+      
+        <div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/Hygge-soft/ai-docs-framework" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.f886a092.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7c377c4.min.js"></script>
+      
+        <script src="../../js/timeago.min.js"></script>
+      
+        <script src="../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../_theme/javascripts/print-button.js"></script>
+      
+    
+  </body>
+</html>
